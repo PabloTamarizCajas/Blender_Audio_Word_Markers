@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Whisper local binaries & models (>100 MB)
+whisper/
+*.bin
+*.exe
+*.dll
+*.dylib
+*.so
+*_temp_whisper.json
+
+# Blender backups & temp files
+*.blend1
+*.blend2
+*.blend@
+
+# Packaging & build outputs
+*.zip
+dist/
+build/
+*.egg-info/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

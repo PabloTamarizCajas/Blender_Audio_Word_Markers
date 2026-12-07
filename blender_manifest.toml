@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "audio_word_markers"
+version = "1.3.0"
+name = "Audio Word Markers"
+tagline = "Sync voiceover audio and automatically generate word-by-word Timeline markers via local Whisper.cpp"
+maintainer = "Pablo Tamariz"
+type = "add-on"
+
+website = "https://github.com/PabloTamarizCajas/Blender_Audio_Word_Markers"
+tags = ["Animation", "Sequencer"]
+
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Read audio files and write local word-level JSON transcriptions"
